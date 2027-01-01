@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.3] - 2027-01-01
+
+### Changed
+
+- Refresh project dependencies and tooling ([#98](https://github.com/bluecloud-dev/proxy-toggler/pull/98), [#99](https://github.com/bluecloud-dev/proxy-toggler/pull/99), [#96](https://github.com/bluecloud-dev/proxy-toggler/pull/96)).
+
 ## [0.3.2] - 2026-11-19
 
 ### Security
